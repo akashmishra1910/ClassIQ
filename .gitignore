@@ -1,0 +1,16 @@
+# Environment files
+backend/.env
+classiq/.env
+*.env
+
+# Node modules
+node_modules
+
+# Logs
+*.log
+
+# System files
+.DS_Store
+
+# Editor settings
+.vscode/
