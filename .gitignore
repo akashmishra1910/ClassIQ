@@ -1,16 +1,9 @@
-# Environment files
-backend/.env
-classiq/.env
-*.env
+.env
 
-# Node modules
-node_modules
 
-# Logs
-*.log
+#nodemodules
+node_modules/
 
-# System files
-.DS_Store
+package-lock.json/
 
-# Editor settings
-.vscode/
+
